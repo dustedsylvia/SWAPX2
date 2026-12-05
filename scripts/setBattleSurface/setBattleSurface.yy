@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"setBattleSurface",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"setBattleSurface",
+  "parent":{
+    "name":"drawing",
+    "path":"folders/scripts/drawing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

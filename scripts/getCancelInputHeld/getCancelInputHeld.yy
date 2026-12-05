@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"getCancelInputHeld",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"getCancelInputHeld",
+  "parent":{
+    "name":"held",
+    "path":"folders/scripts/inputs/held.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

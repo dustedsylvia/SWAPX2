@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"getRightInputHeld",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"getRightInputHeld",
+  "parent":{
+    "name":"held",
+    "path":"folders/scripts/inputs/held.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

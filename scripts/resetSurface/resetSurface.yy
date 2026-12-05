@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"resetSurface",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"resetSurface",
+  "parent":{
+    "name":"drawing",
+    "path":"folders/scripts/drawing.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"getLeftInputPressed",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"getLeftInputPressed",
+  "parent":{
+    "name":"pressed",
+    "path":"folders/scripts/inputs/pressed.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

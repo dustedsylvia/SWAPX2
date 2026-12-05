@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"NO_AI",
+  "name":"NO_AI",
+  "parent":{
+    "name":"documentation",
+    "path":"folders/documentation.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
