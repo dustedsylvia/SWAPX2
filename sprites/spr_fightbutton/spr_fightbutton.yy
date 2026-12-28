@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_fightbutton",
+  "%Name":"spr_fightButton",
   "bboxMode":0,
   "bbox_bottom":45,
   "bbox_left":0,
@@ -22,19 +22,19 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"04d92810-31d8-4333-8035-8d326832d92c","blendMode":0,"displayName":"default","isLocked":false,"name":"04d92810-31d8-4333-8035-8d326832d92c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_fightbutton",
+  "name":"spr_fightButton",
   "nineSlice":null,
-  "origin":9,
+  "origin":4,
   "parent":{
     "name":"buttons",
-    "path":"folders/sprites/player/battle/ui/buttons.yy",
+    "path":"folders/sprites/battle/ui/buttons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_fightbutton",
+    "%Name":"spr_fightButton",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -58,7 +58,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_fightbutton",
+    "name":"spr_fightButton",
     "playback":1,
     "playbackSpeed":0.0,
     "playbackSpeedType":0,
@@ -70,17 +70,17 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9ba11682-d199-4029-8e2e-3f17c9de96b1","path":"sprites/spr_fightbutton/spr_fightbutton.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9ba11682-d199-4029-8e2e-3f17c9de96b1","path":"sprites/spr_fightButton/spr_fightButton.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"5d571c64-1d9c-4e3d-bfb1-d30512df189f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"44b1acaf-ee72-4b0a-8129-8093a435422b","path":"sprites/spr_fightbutton/spr_fightbutton.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"44b1acaf-ee72-4b0a-8129-8093a435422b","path":"sprites/spr_fightButton/spr_fightButton.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"b7166aaa-a537-4231-82f5-14f673f26526","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":2,
-    "yorigin":2,
+    "xorigin":57,
+    "yorigin":23,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

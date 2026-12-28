@@ -1,30 +1,36 @@
-soulmode = "red"; // if you want the soul to be inoperable, specify "none" or something like that
-souldir = "n/a";
+soulMode = "red"; // if you want the soul to be inoperable, specify "none" or something like that
+soulDir = "n/a";
 
-soul_xvelocity = 0;
-soul_yvelocity = 0;
+soulXVel = 0;
+soulYVel = 0;
 
-soul_speed = 120; // 120 pixels per second
+soulSpeed = 120; // 120 pixels per second
 
-target_lerp_x = x;
-target_lerp_y = y;
-lerp_speed = 0.4;
+targetLerpX = x;
+targetLerpY = y;
 
-slow_multiplier = 0.5;
+targetLerpXS = image_xscale;
+targetLerpXY = image_yscale;
 
-function moveTo(new_x, new_y) {
-	lerpTo(new_x, new_y);
-	x = new_x;
-	y = new_y;
+lerpSpeed = 0.02;
+
+slowMultiplier = 0.5;
+
+function moveTo(newX, newY) {
+	lerpTo(newX, newY);
+	x = newX;
+	y = newY;
 }
 
-function move(relative_x, relative_y) {
-	x += relative_x;
-	y += relative_y;
+function move(relativeX, relativeY) {
+	x += relativeX;
+	y += relativeY;
 	lerpTo(x, y);
 }
 
-function lerpTo(new_lerp_x, new_lerp_y) {
-	target_lerp_x = new_lerp_x;
-	target_lerp_y = new_lerp_y;
+function lerpTo(newLerpX, newLerpY, lspeed=0.02) {
+	targetLerpX = newLerpX;
+	targetLerpY = newLerpY;
+	
+	lerpSpeed = lspeed;
 }

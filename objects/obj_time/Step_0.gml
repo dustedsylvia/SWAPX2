@@ -1,7 +1,8 @@
-global.clock = delta_time;
-global.clock_seconds = delta_time / 1000000;
+global.dt = delta_time;
+global.dtSeconds = delta_time / 1000000;
 global.frame += 1;
+global.clock += global.dtSeconds;
 
 if (global.frame == 500) {
-	room_goto(test_room); // DESTRUCTIVE
+	room_goto(room_test); // DESTRUCTIVE
 }
