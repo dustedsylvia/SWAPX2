@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"playSound",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"playSound",
+  "parent":{
+    "name":"sound",
+    "path":"folders/scripts/sound.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
